@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/markaglo/module_6_part3-backend:f79f0ca3db1469ef153b918b4792dcc3a82ec590
+          image: ghcr.io/markaglo/module_6_part3-backend:ada83a7a0d624c6be65bf3dc9f9f3d7916cd8fe7
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
